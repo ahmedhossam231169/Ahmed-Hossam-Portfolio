@@ -607,6 +607,39 @@ html { scrollbar-color: var(--border) var(--bg); scrollbar-width: thin; }
 /* badges pinned to the bottom so cards in a row line up */
 .mini .badges { margin-top: auto; margin-bottom: 0; }
 
+/* ---------- 9b. Résumé ---------- */
+.resume__line {
+  max-width: 48ch;
+  color: var(--text-muted);
+  margin-bottom: var(--sp-8);
+}
+.resume__card {
+  display: flex;
+  align-items: center;
+  gap: var(--sp-6);
+  flex-wrap: wrap;
+  padding: var(--sp-8);
+  border: 1px solid var(--border);
+  border-radius: var(--radius-lg);
+  background: var(--surface);
+  box-shadow: var(--shadow);
+}
+.resume__icon { color: var(--accent); flex-shrink: 0; }
+.resume__meta { margin-right: auto; }
+.resume__name { font-weight: 600; }
+.resume__file {
+  font-size: var(--fs-sm);
+  color: var(--text-muted);
+  margin-top: var(--sp-1);
+}
+.resume__actions { display: flex; flex-wrap: wrap; gap: var(--sp-3); }
+
+@media (max-width: 560px) {
+  .resume__meta { margin-right: 0; }
+  .resume__actions { width: 100%; }
+  .resume__actions .btn { flex: 1; justify-content: center; }
+}
+
 /* ---------- 10. Contact ---------- */
 .contact { text-align: center; }
 .contact .section__title { margin-bottom: var(--sp-4); }

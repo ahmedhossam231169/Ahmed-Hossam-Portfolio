@@ -46,6 +46,7 @@
         <li><a href="#about" class="nav__link">About</a></li>
         <li><a href="#skills" class="nav__link">Skills</a></li>
         <li><a href="#projects" class="nav__link">Projects</a></li>
+        <li><a href="#resume" class="nav__link">Résumé</a></li>
         <li><a href="#contact" class="nav__link">Contact</a></li>
       </ul>
 
@@ -166,6 +167,10 @@
                 React.js
               </li>
               <li class="skill">
+                <svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9.5" fill="none" stroke="currentColor" stroke-width="2"/><path d="M8.5 16V8l7 8.5" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/><path d="M15 8v6" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></svg>
+                Next.js
+              </li>
+              <li class="skill">
                 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" aria-hidden="true"><path d="M3 9c1.5-3 4-3.6 6-2.4 1.1.7 1.8 1.9 3 2.4 2 .8 4.5.6 6-2.4M3 16.5c1.5-3 4-3.6 6-2.4 1.1.7 1.8 1.9 3 2.4 2 .8 4.5.6 6-2.4"/></svg>
                 Tailwind CSS
               </li>
@@ -212,7 +217,7 @@
         <article class="feature card-tilt" data-reveal aria-labelledby="p-devconnect">
           <div class="feature__body">
             <p class="feature__eyebrow mono">Flagship · Full-Stack</p>
-            <h3 class="feature__title" id="p-devconnect">LoopIn</h3>
+            <h3 class="feature__title" id="p-devconnect">DevConnect</h3>
             <p class="feature__sub">Developer Community Platform</p>
             <p class="feature__desc">
               A full-stack social platform connecting developers and recruiters — JWT plus
@@ -223,16 +228,16 @@
               <li>React.js</li><li>TypeScript</li><li>Tailwind CSS</li><li>Node.js</li><li>Socket.io</li>
             </ul>
             <div class="card__actions">
-              <a class="btn btn--primary btn--sm" href="https://loopin-beta-lovat.vercel.app" target="_blank" rel="noopener">Live Demo
+              <a class="btn btn--primary btn--sm" href="https://devconnect-beta-lovat.vercel.app/" target="_blank" rel="noopener">Live Demo
                 <svg viewBox="0 0 24 24" width="14" height="14" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 17 17 7M9 7h8v8"/></svg>
               </a>
-              <a class="btn btn--ghost btn--sm" href="https://github.com/ahmedhossam231169/LoopIn" target="_blank" rel="noopener">Code</a>
+              <a class="btn btn--ghost btn--sm" href="https://github.com/ahmedhossam231169/devconnect" target="_blank" rel="noopener">Code</a>
             </div>
           </div>
 
           <!-- Stylized product mockup (SVG, theme-aware) -->
           <div class="feature__visual browser" role="img" aria-label="Stylized preview of the DevConnect interface: sidebar, post feed with a highlighted code snippet, and a chat panel">
-            <div class="browser__bar"><i></i><i></i><i></i><span class="mono">LoopIn</span></div>
+            <div class="browser__bar"><i></i><i></i><i></i><span class="mono">devconnect</span></div>
             <svg class="browser__screen" viewBox="0 0 480 300" aria-hidden="true">
               <!-- sidebar -->
               <rect x="16" y="16" width="88" height="268" rx="8" class="mk-surface"/>
@@ -524,10 +529,38 @@
       </div>
     </section>
 
+    <!-- ============ RÉSUMÉ ============ -->
+    <section class="section section--alt" id="resume" aria-labelledby="resume-title">
+      <div class="container resume">
+        <p class="section__label mono" data-reveal>04 — Résumé</p>
+        <h2 class="section__title" id="resume-title" data-reveal>Grab the full CV</h2>
+        <p class="resume__line" data-reveal style="--d: 80ms">
+          One page, Europass format — education, the Route diploma, the full skill set, and every
+          project with live links.
+        </p>
+        <div class="resume__card" data-reveal style="--d: 140ms">
+          <svg class="resume__icon" viewBox="0 0 24 24" width="30" height="30" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8Z"/><path d="M14 2v6h6"/><path d="M9 13h6M9 17h4"/>
+          </svg>
+          <div class="resume__meta">
+            <p class="resume__name">Ahmed Hossam — Frontend Developer</p>
+            <p class="resume__file mono">PDF · updated Sep 2026</p>
+          </div>
+          <div class="resume__actions">
+            <a class="btn btn--primary btn--sm" href="Ahmed-Hossam-CV.pdf" download>
+              <svg viewBox="0 0 24 24" width="15" height="15" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg>
+              Download CV
+            </a>
+            <a class="btn btn--ghost btn--sm" href="Ahmed-Hossam-CV.pdf" target="_blank" rel="noopener">View in browser</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
     <!-- ============ CONTACT ============ -->
-    <section class="section section--alt" id="contact" aria-labelledby="contact-title">
+    <section class="section" id="contact" aria-labelledby="contact-title">
       <div class="container contact">
-        <p class="section__label mono" data-reveal>04 — Contact</p>
+        <p class="section__label mono" data-reveal>05 — Contact</p>
         <h2 class="section__title" id="contact-title" data-reveal>Let's build something</h2>
         <p class="contact__line" data-reveal style="--d: 80ms">
           Open to frontend roles and freelance projects. The fastest way to reach me is email —
